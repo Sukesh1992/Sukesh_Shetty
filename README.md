@@ -11,7 +11,7 @@ QA Engineering Analyst/SDET | Passionate about Automation & Cloud
   
 ## 🛠️ Tech Stack
 - Languages: C, Java, Python, Vbscripting
-- Testing Tools: Selenium, Playwright, Postman
+- Testing Tools: Selenium, UFT, Postman
 - DevOps: GitHub Actions, Azure DevOps, Docker
 
 ## 📚 Currently Learning

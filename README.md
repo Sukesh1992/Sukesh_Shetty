@@ -1,18 +1,23 @@
 # Hi, I'm Sukesh Shetty 👋
-Quality Engineer Analyst ,SDET | Passionate about Automation & Cloud
-- 🔍 QA having Manual and Automation background (Selenium, UFT)
-- ☁️ Exploring cloud technologies (Azure, GCP) and CI/CD pipelines
-- 🌍 Career goal: stable, high-salary SDET role abroad
+QA Engineering Analyst/SDET | Passionate about Automation & Cloud
 
-## 🛠️ Tech Stack
-- Languages: Java, Python, Vbscripting
-- Testing: Selenium, UFT, Postman, REST, SOAPUI
-- DevOps: GitHub Actions, Azure DevOps, Docker
+## 🔍 About Me
+- Strong foundation in manual testing and automation frameworks
+- Exploring CI/CD pipelines and cloud technologies (Azure, GCP) and AI in Test
+- Interested in building scalable, reliable, and maintainable test solutions
+
+## 🌍 Career goal
+- To advance my expertise in automation frameworks, CI/CD pipelines, and cloud technologies, while exploring and applying AI in software testing to enhance efficiency, accuracy, and scalability. My goal is to contribute to building high‑quality systems and drive innovation in test engineering.
   
+## 🛠️ Tech Stack
+- Languages: C, Java, Python, Vbscripting
+- Testing Tools: Selenium, Playwright, Postman
+- DevOps: GitHub Actions, Azure DevOps, Docker
+
 ## 📚 Currently Learning
-- Advanced Git workflows
+- Advanced Git workflows for team collaboration
 - Performance testing with JMeter
-- Cloud fundamentals (AZ-900 certification prep)
+- Cloud fundamentals and DevOps practices
 
 ## 🔗 Connect
 - www.linkedin.com/in/sukesh-shetty-64b60b83
